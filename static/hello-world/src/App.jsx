@@ -1,6 +1,6 @@
 
-import React, { useMemo, useState } from 'react';
-import { requestJira } from '@forge/bridge';
+import React, { useEffect, useMemo, useState } from 'react';
+import { requestJira, context } from '@forge/bridge';
 import './App.css';
 import { evaluateEquipmentRisk } from './riskEngine';
 import { equipmentSeed } from './equipmentData';
@@ -233,7 +233,20 @@ function App() {
   const [investigationError, setInvestigationError] = useState('');
   const [investigationSearch, setInvestigationSearch] = useState('');
   const [investigationStatus, setInvestigationStatus] = useState('All');
+  const [jiraHost, setJiraHost] = useState('');
   const [creatingEquipmentId, setCreatingEquipmentId] = useState('');
+
+  useEffect(() => {
+    const loadHost = async () => {
+      try {
+        const { host } = await context.getContext();
+        setJiraHost(host);
+      } catch {
+        setJiraHost('');
+      }
+    };
+    loadHost();
+  }, []);
 
   const departments = [...new Set(equipment.map(item => item.department))];
 
@@ -340,7 +353,7 @@ function App() {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
-          jql: 'project = OPS AND labels = opssignal ORDER BY updated DESC',
+          jql: 'project = OM AND labels = opssignal ORDER BY updated DESC',
           fields: ['summary', 'status', 'labels', 'updated', 'description'],
           maxResults: 100,
         }),
@@ -369,7 +382,7 @@ function App() {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
-          jql: `project = OPS AND labels = "${equipmentLabel}"`,
+          jql: `project = OM AND labels = "${equipmentLabel}"`,
           fields: ['summary', 'status', 'labels', 'updated'],
           maxResults: 10,
         }),
@@ -391,7 +404,7 @@ function App() {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           fields: {
-            project: { key: 'OPS' },
+            project: { key: 'OM' },
             issuetype: { name: 'Task' },
             summary: `OpsSignal investigation: ${item.name} (${item.id})`,
             description: createDescriptionDocument(item),
@@ -1048,7 +1061,7 @@ function App() {
               <div>
                 <div className="breadcrumb">Workspace / Jira Investigations</div>
                 <h1>Jira Investigations</h1>
-                <p>Review and track equipment reliability investigations in Jira project OPS.</p>
+                <p>Review and track equipment reliability investigations in Jira project OM.</p>
               </div>
               <div className="period-tag">Live Jira issues</div>
             </header>
@@ -1074,7 +1087,7 @@ function App() {
               />
               <MetricCard
                 label="Project"
-                value="OPS"
+                value="OM"
                 note="OpsSignal Maintenance"
                 color="#172B4D"
               />
@@ -1154,10 +1167,8 @@ function App() {
                           equipmentId.toLowerCase()
                         );
                         let issueUrl = '';
-                        try {
-                          issueUrl = new URL(issue.self).origin + `/browse/${issue.key}`;
-                        } catch {
-                          issueUrl = '';
+                        if (jiraHost) {
+                          issueUrl = `https://${jiraHost}/browse/${issue.key}`;
                         }
 
                         return (
@@ -1185,13 +1196,14 @@ function App() {
                             <td>{issue.fields.updated ? formatMaintenanceDate(issue.fields.updated.slice(0, 10)) : '—'}</td>
                             <td>
                               {issueUrl ? (
-                                <a className="text-link" href={issueUrl} target="_blank" rel="noreferrer">Open in Jira</a>
+                                <a className="text-link" href={issueUrl} target="_self" rel="noreferrer">Open in Jira</a>
                               ) : '—'}
                             </td>
                           </tr>
                         );
                       })}
                     {!investigationsLoading &&
+                      !investigationError &&
                       investigations.length === 0 && (
                         <tr>
                           <td colSpan="6" className="empty-state">No Jira investigations found.</td>
