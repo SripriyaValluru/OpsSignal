@@ -1,6 +1,6 @@
 
 import React, { useMemo, useState } from 'react';
-import { requestJira } from '@forge/bridge';
+import { requestJira, router } from '@forge/bridge';
 import './App.css';
 import { evaluateEquipmentRisk } from './riskEngine';
 import { equipmentSeed } from './equipmentData';
@@ -235,6 +235,10 @@ function App() {
   const [investigationStatus, setInvestigationStatus] = useState('All');
   const [jiraHost, setJiraHost] = useState('ops-signal.atlassian.net');
   const [creatingEquipmentId, setCreatingEquipmentId] = useState('');
+  const [agentMessages, setAgentMessages] = useState([
+    { role: 'agent', text: 'Hi! Ask me about equipment risk, critical devices, or downtime.' },
+  ]);
+  const [agentInput, setAgentInput] = useState('');
 
   const departments = [...new Set(equipment.map(item => item.department))];
 
@@ -360,6 +364,36 @@ function App() {
     }
   };
 
+  const answerAgentQuestion = (question) => {
+    const q = question.toLowerCase();
+    if (q.includes('critical')) {
+      const critical = equipment.filter(e => e.risk === 'Critical');
+      return `Critical equipment (${critical.length}): ${critical.map(e => `${e.id} ${e.name} (score ${e.score})`).join(', ')}. Scores are illustrative.`;
+    }
+    if (q.includes('highest') || q.includes('top') || q.includes('risk')) {
+      const top = [...equipment].sort((a, b) => b.score - a.score).slice(0, 3);
+      return `Highest risk: ${top.map(e => `${e.id} ${e.name} — ${e.risk} (${e.score})`).join('; ')}.`;
+    }
+    const idMatch = q.match(/eq-\d+/i);
+    if (idMatch) {
+      const item = equipment.find(e => e.id.toLowerCase() === idMatch[0].toUpperCase());
+      if (item) return `${item.id} ${item.name}: ${item.risk} (score ${item.score}), ${item.department}, ${item.breakdowns} breakdowns, ${item.downtime}h downtime.`;
+    }
+    if (q.includes('downtime')) {
+      const total = equipment.reduce((s, e) => s + e.downtime, 0);
+      return `Total recorded downtime: ${total} hours across ${equipment.length} devices.`;
+    }
+    return 'Try asking: "which equipment is critical?", "highest risk?", "tell me about EQ-101", or "total downtime?".';
+  };
+
+  const sendAgentMessage = () => {
+    const text = agentInput.trim();
+    if (!text) return;
+    const answer = answerAgentQuestion(text);
+    setAgentMessages(prev => [...prev, { role: 'user', text }, { role: 'agent', text: answer }]);
+    setAgentInput('');
+  };
+
   const createInvestigation = async (item) => {
     setCreatingEquipmentId(item.id);
     setInvestigationError('');
@@ -453,7 +487,7 @@ function App() {
 
         <div className="nav-label">WORKSPACE</div>
         <nav>
-          {['Dashboard', 'Equipment', 'Maintenance', 'Breakdown Insights', 'Jira Investigations'].map(item => (
+          {['Dashboard', 'Equipment', 'Maintenance', 'Breakdown Insights', 'Jira Investigations', 'Ask Agent'].map(item => (
             <button
               key={item}
               className={`nav-item ${page === item ? 'active' : ''}`}
@@ -465,10 +499,11 @@ function App() {
                 }
               }}
             >
-              {item === 'Dashboard' ? '▦' :
+{item === 'Dashboard' ? '▦' :
                 item === 'Equipment' ? '▣' :
                 item === 'Maintenance' ? '◷' :
-                item === 'Breakdown Insights' ? '⌁' : '✓'}
+                item === 'Breakdown Insights' ? '⌁' :
+                item === 'Jira Investigations' ? '✓' : '💬'}
               {' '}{item}
             </button>
           ))}
@@ -1156,7 +1191,7 @@ function App() {
                         );
                         let issueUrl = '';
                         if (jiraHost) {
-                          issueUrl = `https://${jiraHost}/browse/${issue.key}`;
+                          issueUrl = `https://${jiraHost}/jira/software/projects/OM/boards/179?filter=&groupBy=none&selectedIssue=${encodeURIComponent(issue.key)}`;
                         }
 
                         return (
@@ -1184,7 +1219,13 @@ function App() {
                             <td>{issue.fields.updated ? formatMaintenanceDate(issue.fields.updated.slice(0, 10)) : '—'}</td>
                             <td>
                               {issueUrl ? (
-                                <a className="text-link" href={issueUrl} target="_self" rel="noreferrer">Open in Jira</a>
+                                <a
+                                  className="text-link"
+                                  href={issueUrl}
+                                  onClick={event => openJiraIssue(event, issueUrl)}
+                                >
+                                  Open in Jira
+                                </a>
                               ) : '—'}
                             </td>
                           </tr>
@@ -1204,11 +1245,45 @@ function App() {
           </>
         )}
 
+        {page === 'Ask Agent' && (
+          <>
+            <header className="topbar">
+              <div>
+                <div className="breadcrumb">Workspace / Ask Agent</div>
+                <h1>Equipment Assistant</h1>
+                <p>Ask questions about equipment risk, critical devices, and downtime.</p>
+              </div>
+              <div className="period-tag">Local demo assistant</div>
+            </header>
+            <section className="panel" style={{ maxWidth: 720 }}>
+              <div style={{ display: 'flex', flexDirection: 'column', gap: 12, minHeight: 320 }}>
+                {agentMessages.map((m, i) => (
+                  <div key={i} style={{ alignSelf: m.role === 'user' ? 'flex-end' : 'flex-start', background: m.role === 'user' ? '#172B4D' : '#f1f5f9', color: m.role === 'user' ? '#fff' : '#172B4D', padding: '8px 12px', borderRadius: 8, maxWidth: '80%' }}>
+                    {m.text}
+                  </div>
+                ))}
+              </div>
+              <div style={{ display: 'flex', gap: 8, marginTop: 12 }}>
+                <input
+                  type="text"
+                  value={agentInput}
+                  onChange={e => setAgentInput(e.target.value)}
+                  onKeyDown={e => { if (e.key === 'Enter') sendAgentMessage(); }}
+                  placeholder="Ask about equipment..."
+                  style={{ flex: 1, padding: 8, borderRadius: 6, border: '1px solid #cbd5e1' }}
+                />
+                <button className="text-button" type="button" onClick={sendAgentMessage}>Send</button>
+              </div>
+            </section>
+          </>
+        )}
+
         {page !== 'Dashboard' &&
           page !== 'Equipment' &&
           page !== 'Maintenance' &&
           page !== 'Breakdown Insights' &&
-          page !== 'Jira Investigations' && (
+          page !== 'Jira Investigations' &&
+          page !== 'Ask Agent' && (
           <section className="panel coming-soon">
             <div className="breadcrumb">Workspace / {page}</div>
             <h1>{page}</h1>
