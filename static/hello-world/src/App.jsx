@@ -1,6 +1,6 @@
 
-import React, { useEffect, useMemo, useState } from 'react';
-import { requestJira, context } from '@forge/bridge';
+import React, { useMemo, useState } from 'react';
+import { requestJira } from '@forge/bridge';
 import './App.css';
 import { evaluateEquipmentRisk } from './riskEngine';
 import { equipmentSeed } from './equipmentData';
@@ -233,20 +233,8 @@ function App() {
   const [investigationError, setInvestigationError] = useState('');
   const [investigationSearch, setInvestigationSearch] = useState('');
   const [investigationStatus, setInvestigationStatus] = useState('All');
-  const [jiraHost, setJiraHost] = useState('');
+  const [jiraHost, setJiraHost] = useState('ops-signal.atlassian.net');
   const [creatingEquipmentId, setCreatingEquipmentId] = useState('');
-
-  useEffect(() => {
-    const loadHost = async () => {
-      try {
-        const { siteUrl } = await context.getContext();
-        setJiraHost(siteUrl ? siteUrl.replace(/^https?:\/\//, '') : '');
-      } catch {
-        setJiraHost('');
-      }
-    };
-    loadHost();
-  }, []);
 
   const departments = [...new Set(equipment.map(item => item.department))];
 
