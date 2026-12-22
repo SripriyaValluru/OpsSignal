@@ -239,8 +239,8 @@ function App() {
   useEffect(() => {
     const loadHost = async () => {
       try {
-        const { host } = await context.getContext();
-        setJiraHost(host);
+        const { siteUrl } = await context.getContext();
+        setJiraHost(siteUrl ? siteUrl.replace(/^https?:\/\//, '') : '');
       } catch {
         setJiraHost('');
       }
