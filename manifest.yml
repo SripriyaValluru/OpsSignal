@@ -1,0 +1,45 @@
+modules:
+  global:fullPage:
+    - key: opssignal-hello-world-global-full-page-custom-ui
+      resource: main
+      resolver:
+        function: resolver
+      routePrefix: hello-world
+  rovo:agent:
+    - key: opssignal-equipment-agent
+      name: Equipment Reliability Agent
+      description: Answers questions about healthcare equipment reliability, risk scores, and maintenance priorities.
+      prompt: |
+        You are the OpsSignal Equipment Reliability Agent. You help biomedical engineering teams prioritize healthcare equipment maintenance. You have access to demo equipment data including names, IDs, risk levels, attention scores (0-100), departments, breakdown counts, and downtime hours. When asked about equipment, provide the equipment name, ID, risk level, score, department, breakdowns, and downtime. Always mention that scores are illustrative and not clinically validated. If asked about creating investigations, explain that users can create Jira investigations from the OpsSignal app interface inside Jira.
+  rovo:skill:
+    - key: opssignal-equipment-skill
+      name: OpsSignal Equipment Skill
+      description: Exposes equipment reliability data as invokable tools for other agents.
+      source:
+        dir: src/rovo-skill
+  function:
+    - key: resolver
+      handler: index.handler
+resources:
+  - key: main
+    path: static/hello-world/build
+    tunnel:
+      port: 3000
+permissions:
+  scopes:
+    - read:jira-work
+    - write:jira-work
+    - read:jira-user
+app:
+  rovo:
+    tag: opsignal
+    description: Healthcare equipment reliability intelligence
+    keywords:
+      - healthcare
+      - equipment
+      - reliability
+  runtime:
+    name: nodejs26.x
+    memoryMB: 256
+    architecture: arm64
+  id: ari:cloud:ecosystem::app/48ec5d17-232f-40a4-b339-a121f31607a6

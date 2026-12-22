@@ -1,0 +1,208 @@
+breakdown_id,equipment_id,hospital,event_date,failure_category,severity,downtime_hours,resolution_status,resolution_date,description,data_provenance
+BD-0001,PM-1042,Alappuzha District Hospital,2026-10-08,Power supply,High,7,Resolved,2026-10-09,Synthetic power supply event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0002,PM-1042,Alappuzha District Hospital,2026-03-21,Sensor fault,High,6,Resolved,2026-03-23,Synthetic sensor fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0003,PM-1042,Alappuzha District Hospital,2026-05-14,Calibration drift,High,6,Resolved,2026-05-14,Synthetic calibration drift event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0004,VC-2031,Government Medical College Alappuzha,2026-10-09,Mechanical wear,High,5,Resolved,2026-10-10,Synthetic mechanical wear event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0005,VC-2031,Government Medical College Alappuzha,2026-03-03,Software fault,High,5,Resolved,2026-03-05,Synthetic software fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0006,VC-2031,Government Medical College Alappuzha,2026-05-26,Calibration drift,High,4,Resolved,2026-05-28,Synthetic calibration drift event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0007,XR-1008,Cherthala Taluk Hospital,2026-10-25,Mechanical wear,High,8,Resolved,2026-10-25,Synthetic mechanical wear event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0008,XR-1008,Cherthala Taluk Hospital,2026-03-22,Sensor fault,High,8,Resolved,2026-03-23,Synthetic sensor fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0009,IN-3012,Mavelikara Medical Centre,2026-10-12,Sensor fault,High,5,Resolved,2026-10-14,Synthetic sensor fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0010,EC-4010,Ernakulam Specialist Hospital,2026-10-19,Software fault,Medium,3,Resolved,2026-10-19,Synthetic software fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0011,AN-5011,Kottayam Institute of Medical Sciences,2026-10-15,Power supply,High,6,Resolved,2026-10-16,Synthetic power supply event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0012,AN-5011,Kottayam Institute of Medical Sciences,2026-03-28,Calibration drift,High,6,Resolved,2026-03-30,Synthetic calibration drift event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0013,DF-7012,Kollam Coastal Medical Centre,2026-10-11,Software fault,High,4,Resolved,2026-10-13,Synthetic software fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0014,LB-8010,Thrissur Care Hospital,2026-10-22,Calibration drift,High,5,Resolved,2026-10-23,Synthetic calibration drift event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0015,LB-8010,Thrissur Care Hospital,2026-03-04,Sensor fault,High,4,Resolved,2026-03-06,Synthetic sensor fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0016,EQ-2011,Kannur Government Hospital,2026-10-01,Software fault,High,12,Resolved,2026-10-01,Synthetic software fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0017,EQ-2012,Alappuzha District Hospital,2026-10-17,Power supply,High,2,Resolved,2026-10-18,Synthetic power supply event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0018,EQ-2013,Government Medical College Alappuzha,2026-10-20,Software fault,High,4,Resolved,2026-10-21,Synthetic software fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0019,EQ-2013,Government Medical College Alappuzha,2026-03-26,Calibration drift,High,8,Resolved,2026-03-27,Synthetic calibration drift event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0020,EQ-2015,Mavelikara Medical Centre,2026-10-15,Power supply,High,10,Resolved,2026-10-17,Synthetic power supply event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0021,EQ-2016,Kochi Metro General Hospital,2026-10-16,Sensor fault,Medium,2,Resolved,2026-10-17,Synthetic sensor fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0022,EQ-2016,Kochi Metro General Hospital,2026-03-14,Mechanical wear,Medium,12,Resolved,2026-03-14,Synthetic mechanical wear event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0023,EQ-2016,Kochi Metro General Hospital,2026-05-16,Mechanical wear,Medium,8,Resolved,2026-05-17,Synthetic mechanical wear event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0024,EQ-2017,Ernakulam Specialist Hospital,2026-10-02,Calibration drift,Medium,12,Resolved,2026-10-03,Synthetic calibration drift event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0025,EQ-2018,Kottayam Institute of Medical Sciences,2026-10-23,Software fault,Medium,4,Resolved,2026-10-24,Synthetic software fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0026,EQ-2018,Kottayam Institute of Medical Sciences,2026-03-03,Mechanical wear,Medium,3,Resolved,2026-03-03,Synthetic mechanical wear event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0027,EQ-2021,Thrissur Care Hospital,2026-10-12,Software fault,Medium,4,Resolved,2026-10-14,Synthetic software fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0028,EQ-2022,Palakkad Regional Hospital,2026-10-27,Software fault,Medium,6,Resolved,2026-10-29,Synthetic software fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0029,EQ-2023,Kannur Government Hospital,2026-10-24,Mechanical wear,Medium,12,Resolved,2026-10-24,Synthetic mechanical wear event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0030,EQ-2023,Kannur Government Hospital,2026-03-16,Sensor fault,Medium,2,Resolved,2026-03-18,Synthetic sensor fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0031,EQ-2025,Government Medical College Alappuzha,2026-10-27,Power supply,High,6,Resolved,2026-10-28,Synthetic power supply event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0032,EQ-2026,Cherthala Taluk Hospital,2026-10-17,Power supply,Medium,12,Resolved,2026-10-18,Synthetic power supply event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0033,EQ-2026,Cherthala Taluk Hospital,2026-03-21,Mechanical wear,Medium,2,Resolved,2026-03-21,Synthetic mechanical wear event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0034,EQ-2026,Cherthala Taluk Hospital,2026-05-12,Power supply,Medium,6,Resolved,2026-05-14,Synthetic power supply event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0035,EQ-2027,Mavelikara Medical Centre,2026-10-04,Sensor fault,High,2,Resolved,2026-10-06,Synthetic sensor fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0036,EQ-2028,Kochi Metro General Hospital,2026-10-27,Calibration drift,Medium,6,Resolved,2026-10-27,Synthetic calibration drift event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0037,EQ-2028,Kochi Metro General Hospital,2026-03-28,Sensor fault,Medium,3,Resolved,2026-03-29,Synthetic sensor fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0038,EQ-2031,Pathanamthitta District Hospital,2026-10-11,Mechanical wear,Medium,2,Resolved,2026-10-12,Synthetic mechanical wear event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0039,EQ-2032,Kollam Coastal Medical Centre,2026-10-06,Software fault,High,4,Resolved,2026-10-07,Synthetic software fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0040,EQ-2033,Thrissur Care Hospital,2026-10-26,Mechanical wear,High,10,Resolved,2026-10-27,Synthetic mechanical wear event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0041,EQ-2033,Thrissur Care Hospital,2026-03-21,Sensor fault,High,6,Resolved,2026-03-22,Synthetic sensor fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0042,EQ-2035,Kannur Government Hospital,2026-10-23,Power supply,High,10,Resolved,2026-10-24,Synthetic power supply event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0043,EQ-2036,Alappuzha District Hospital,2026-10-15,Mechanical wear,Medium,6,Resolved,2026-10-15,Synthetic mechanical wear event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0044,EQ-2036,Alappuzha District Hospital,2026-03-03,Calibration drift,Medium,4,Resolved,2026-03-03,Synthetic calibration drift event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0045,EQ-2036,Alappuzha District Hospital,2026-05-18,Sensor fault,Medium,8,Resolved,2026-05-18,Synthetic sensor fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0046,EQ-2037,Government Medical College Alappuzha,2026-10-26,Sensor fault,Medium,12,Resolved,2026-10-27,Synthetic sensor fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0047,EQ-2038,Cherthala Taluk Hospital,2026-10-26,Software fault,Medium,8,Resolved,2026-10-27,Synthetic software fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0048,EQ-2038,Cherthala Taluk Hospital,2026-03-20,Software fault,Medium,6,Resolved,2026-03-22,Synthetic software fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0049,EQ-2041,Ernakulam Specialist Hospital,2026-10-13,Power supply,Medium,3,Resolved,2026-10-14,Synthetic power supply event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0050,EQ-2042,Kottayam Institute of Medical Sciences,2026-10-12,Power supply,High,10,Resolved,2026-10-12,Synthetic power supply event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0051,EQ-2043,Pathanamthitta District Hospital,2026-10-21,Sensor fault,High,3,Resolved,2026-10-22,Synthetic sensor fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0052,EQ-2043,Pathanamthitta District Hospital,2026-03-12,Mechanical wear,High,3,Resolved,2026-03-13,Synthetic mechanical wear event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0053,EQ-2045,Thrissur Care Hospital,2026-10-16,Mechanical wear,Medium,4,Resolved,2026-10-18,Synthetic mechanical wear event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0054,EQ-2046,Palakkad Regional Hospital,2026-10-23,Calibration drift,High,3,Resolved,2026-10-25,Synthetic calibration drift event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0055,EQ-2046,Palakkad Regional Hospital,2026-03-03,Sensor fault,High,8,Resolved,2026-03-05,Synthetic sensor fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0056,EQ-2046,Palakkad Regional Hospital,2026-05-25,Mechanical wear,High,12,Resolved,2026-05-26,Synthetic mechanical wear event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0057,EQ-2047,Kannur Government Hospital,2026-10-20,Mechanical wear,High,3,Resolved,2026-10-20,Synthetic mechanical wear event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0058,EQ-2048,Alappuzha District Hospital,2026-10-15,Calibration drift,High,4,Resolved,2026-10-16,Synthetic calibration drift event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0059,EQ-2048,Alappuzha District Hospital,2026-03-06,Calibration drift,High,12,Resolved,2026-03-07,Synthetic calibration drift event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0060,EQ-2051,Mavelikara Medical Centre,2026-10-04,Mechanical wear,Medium,10,Resolved,2026-10-05,Synthetic mechanical wear event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0061,EQ-2052,Kochi Metro General Hospital,2026-10-25,Software fault,Medium,4,Resolved,2026-10-26,Synthetic software fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0062,EQ-2053,Ernakulam Specialist Hospital,2026-10-04,Sensor fault,High,2,Resolved,2026-10-05,Synthetic sensor fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0063,EQ-2053,Ernakulam Specialist Hospital,2026-03-23,Mechanical wear,High,2,Resolved,2026-03-24,Synthetic mechanical wear event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0064,EQ-2055,Pathanamthitta District Hospital,2026-10-09,Calibration drift,High,2,Resolved,2026-10-10,Synthetic calibration drift event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0065,EQ-2056,Kollam Coastal Medical Centre,2026-10-15,Software fault,High,10,Resolved,2026-10-16,Synthetic software fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0066,EQ-2056,Kollam Coastal Medical Centre,2026-03-02,Software fault,High,6,Resolved,2026-03-02,Synthetic software fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0067,EQ-2056,Kollam Coastal Medical Centre,2026-05-14,Power supply,High,12,Resolved,2026-05-14,Synthetic power supply event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0068,EQ-2057,Thrissur Care Hospital,2026-10-08,Software fault,Medium,10,Resolved,2026-10-09,Synthetic software fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0069,EQ-2058,Palakkad Regional Hospital,2026-10-07,Software fault,Medium,10,Resolved,2026-10-07,Synthetic software fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0070,EQ-2058,Palakkad Regional Hospital,2026-03-04,Sensor fault,Medium,4,Resolved,2026-03-06,Synthetic sensor fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0071,EQ-2061,Government Medical College Alappuzha,2026-10-02,Calibration drift,Medium,10,Resolved,2026-10-04,Synthetic calibration drift event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0072,EQ-2062,Cherthala Taluk Hospital,2026-10-15,Power supply,Medium,12,Resolved,2026-10-17,Synthetic power supply event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0073,EQ-2063,Mavelikara Medical Centre,2026-10-10,Mechanical wear,Medium,8,Resolved,2026-10-10,Synthetic mechanical wear event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0074,EQ-2063,Mavelikara Medical Centre,2026-03-20,Power supply,Medium,8,Resolved,2026-03-21,Synthetic power supply event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0075,EQ-2065,Ernakulam Specialist Hospital,2026-10-17,Calibration drift,Medium,10,Resolved,2026-10-18,Synthetic calibration drift event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0076,EQ-2066,Kottayam Institute of Medical Sciences,2026-10-15,Software fault,High,8,Resolved,2026-10-16,Synthetic software fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0077,EQ-2066,Kottayam Institute of Medical Sciences,2026-03-13,Mechanical wear,High,4,Resolved,2026-03-15,Synthetic mechanical wear event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0078,EQ-2066,Kottayam Institute of Medical Sciences,2026-05-08,Sensor fault,High,2,Resolved,2026-05-08,Synthetic sensor fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0079,EQ-2067,Pathanamthitta District Hospital,2026-10-16,Calibration drift,Medium,10,Resolved,2026-10-18,Synthetic calibration drift event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0080,EQ-2068,Kollam Coastal Medical Centre,2026-10-22,Software fault,Medium,6,Resolved,2026-10-22,Synthetic software fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0081,EQ-2068,Kollam Coastal Medical Centre,2026-03-27,Calibration drift,Medium,4,Resolved,2026-03-28,Synthetic calibration drift event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0082,EQ-2071,Kannur Government Hospital,2026-10-27,Mechanical wear,Medium,3,Resolved,2026-10-29,Synthetic mechanical wear event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0083,EQ-2072,Alappuzha District Hospital,2026-10-25,Software fault,Medium,12,Resolved,2026-10-26,Synthetic software fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0084,EQ-2073,Government Medical College Alappuzha,2026-10-24,Power supply,High,10,Resolved,2026-10-25,Synthetic power supply event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0085,EQ-2073,Government Medical College Alappuzha,2026-03-27,Sensor fault,High,12,Resolved,2026-03-28,Synthetic sensor fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0086,EQ-2075,Mavelikara Medical Centre,2026-10-23,Software fault,Medium,10,Resolved,2026-10-25,Synthetic software fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0087,EQ-2076,Kochi Metro General Hospital,2026-10-26,Calibration drift,High,12,Resolved,2026-10-27,Synthetic calibration drift event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0088,EQ-2076,Kochi Metro General Hospital,2026-03-26,Power supply,High,3,Resolved,2026-03-26,Synthetic power supply event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0089,EQ-2076,Kochi Metro General Hospital,2026-05-20,Software fault,High,6,Resolved,2026-05-20,Synthetic software fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0090,EQ-2077,Ernakulam Specialist Hospital,2026-10-22,Software fault,High,8,Resolved,2026-10-24,Synthetic software fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0091,EQ-2078,Kottayam Institute of Medical Sciences,2026-10-10,Sensor fault,High,12,Resolved,2026-10-10,Synthetic sensor fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0092,EQ-2078,Kottayam Institute of Medical Sciences,2026-03-14,Calibration drift,High,10,Resolved,2026-03-14,Synthetic calibration drift event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0093,EQ-2081,Thrissur Care Hospital,2026-10-11,Sensor fault,High,4,Resolved,2026-10-11,Synthetic sensor fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0094,EQ-2082,Palakkad Regional Hospital,2026-10-09,Mechanical wear,High,6,Resolved,2026-10-09,Synthetic mechanical wear event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0095,EQ-2083,Kannur Government Hospital,2026-10-17,Power supply,High,6,Resolved,2026-10-20,Synthetic power supply event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0096,EQ-2083,Kannur Government Hospital,2026-03-17,Power supply,High,10,Resolved,2026-03-19,Synthetic power supply event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0097,EQ-2085,Government Medical College Alappuzha,2026-10-13,Calibration drift,High,3,Resolved,2026-10-15,Synthetic calibration drift event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0098,EQ-2086,Cherthala Taluk Hospital,2026-10-10,Power supply,Medium,2,Resolved,2026-10-11,Synthetic power supply event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0099,EQ-2086,Cherthala Taluk Hospital,2026-03-13,Calibration drift,Medium,6,Resolved,2026-03-15,Synthetic calibration drift event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0100,EQ-2086,Cherthala Taluk Hospital,2026-05-21,Sensor fault,Medium,8,Resolved,2026-05-22,Synthetic sensor fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0101,EQ-2087,Mavelikara Medical Centre,2026-10-25,Calibration drift,Medium,6,Resolved,2026-10-25,Synthetic calibration drift event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0102,EQ-2088,Kochi Metro General Hospital,2026-10-13,Software fault,High,8,Resolved,2026-10-15,Synthetic software fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0103,EQ-2088,Kochi Metro General Hospital,2026-03-06,Software fault,High,8,Resolved,2026-03-06,Synthetic software fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0104,EQ-2091,Pathanamthitta District Hospital,2026-10-07,Sensor fault,High,12,Resolved,2026-10-08,Synthetic sensor fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0105,EQ-2092,Kollam Coastal Medical Centre,2026-10-12,Software fault,Medium,3,Resolved,2026-10-13,Synthetic software fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0106,EQ-2093,Thrissur Care Hospital,2026-10-01,Mechanical wear,High,8,Resolved,2026-10-01,Synthetic mechanical wear event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0107,EQ-2093,Thrissur Care Hospital,2026-03-13,Sensor fault,High,6,Resolved,2026-03-15,Synthetic sensor fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0108,EQ-2095,Kannur Government Hospital,2026-10-22,Mechanical wear,High,4,Resolved,2026-10-24,Synthetic mechanical wear event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0109,EQ-2096,Alappuzha District Hospital,2026-10-15,Software fault,Medium,3,Resolved,2026-10-16,Synthetic software fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0110,EQ-2096,Alappuzha District Hospital,2026-03-07,Calibration drift,Medium,4,Resolved,2026-03-09,Synthetic calibration drift event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0111,EQ-2096,Alappuzha District Hospital,2026-05-07,Calibration drift,Medium,6,Resolved,2026-05-08,Synthetic calibration drift event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0112,EQ-2097,Government Medical College Alappuzha,2026-10-02,Power supply,Medium,4,Resolved,2026-10-03,Synthetic power supply event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0113,EQ-2098,Cherthala Taluk Hospital,2026-10-16,Power supply,Medium,4,Resolved,2026-10-17,Synthetic power supply event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0114,EQ-2098,Cherthala Taluk Hospital,2026-03-15,Software fault,Medium,12,Resolved,2026-03-17,Synthetic software fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0115,EQ-2101,Ernakulam Specialist Hospital,2026-10-24,Mechanical wear,High,12,Resolved,2026-10-26,Synthetic mechanical wear event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0116,EQ-2102,Kottayam Institute of Medical Sciences,2026-10-02,Sensor fault,Medium,10,Resolved,2026-10-03,Synthetic sensor fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0117,EQ-2103,Pathanamthitta District Hospital,2026-10-06,Software fault,High,12,Resolved,2026-10-08,Synthetic software fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0118,EQ-2103,Pathanamthitta District Hospital,2026-03-28,Sensor fault,High,2,Resolved,2026-03-29,Synthetic sensor fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0119,EQ-2105,Thrissur Care Hospital,2026-10-20,Power supply,Medium,4,Resolved,2026-10-21,Synthetic power supply event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0120,EQ-2106,Palakkad Regional Hospital,2026-10-15,Power supply,High,8,Resolved,2026-10-17,Synthetic power supply event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0121,EQ-2106,Palakkad Regional Hospital,2026-03-18,Mechanical wear,High,2,Resolved,2026-03-20,Synthetic mechanical wear event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0122,EQ-2106,Palakkad Regional Hospital,2026-05-13,Sensor fault,High,3,Resolved,2026-05-14,Synthetic sensor fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0123,EQ-2107,Kannur Government Hospital,2026-10-02,Sensor fault,Medium,4,Resolved,2026-10-02,Synthetic sensor fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0124,EQ-2108,Alappuzha District Hospital,2026-10-21,Power supply,High,6,Resolved,2026-10-22,Synthetic power supply event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0125,EQ-2108,Alappuzha District Hospital,2026-03-06,Power supply,High,6,Resolved,2026-03-06,Synthetic power supply event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0126,EQ-2111,Mavelikara Medical Centre,2026-10-02,Sensor fault,Medium,8,Resolved,2026-10-03,Synthetic sensor fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0127,EQ-2112,Kochi Metro General Hospital,2026-10-20,Mechanical wear,Medium,2,Resolved,2026-10-21,Synthetic mechanical wear event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0128,EQ-2113,Ernakulam Specialist Hospital,2026-10-08,Mechanical wear,High,8,Resolved,2026-10-08,Synthetic mechanical wear event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0129,EQ-2113,Ernakulam Specialist Hospital,2026-03-23,Mechanical wear,High,10,Resolved,2026-03-25,Synthetic mechanical wear event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0130,EQ-2115,Pathanamthitta District Hospital,2026-10-28,Calibration drift,Medium,2,Resolved,2026-10-29,Synthetic calibration drift event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0131,EQ-2116,Kollam Coastal Medical Centre,2026-10-05,Software fault,Medium,12,Resolved,2026-10-06,Synthetic software fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0132,EQ-2116,Kollam Coastal Medical Centre,2026-03-19,Calibration drift,Medium,6,Resolved,2026-03-20,Synthetic calibration drift event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0133,EQ-2116,Kollam Coastal Medical Centre,2026-05-04,Mechanical wear,Medium,2,Resolved,2026-05-05,Synthetic mechanical wear event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0134,EQ-2117,Thrissur Care Hospital,2026-10-01,Power supply,High,6,Resolved,2026-10-03,Synthetic power supply event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0135,EQ-2118,Palakkad Regional Hospital,2026-10-04,Mechanical wear,Medium,4,Resolved,2026-10-04,Synthetic mechanical wear event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0136,EQ-2118,Palakkad Regional Hospital,2026-03-20,Sensor fault,Medium,4,Resolved,2026-03-21,Synthetic sensor fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0137,EQ-2121,Government Medical College Alappuzha,2026-10-23,Software fault,High,3,Resolved,2026-10-23,Synthetic software fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0138,EQ-2122,Cherthala Taluk Hospital,2026-10-20,Mechanical wear,Medium,8,Resolved,2026-10-20,Synthetic mechanical wear event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0139,EQ-2123,Mavelikara Medical Centre,2026-10-10,Mechanical wear,Medium,12,Resolved,2026-10-11,Synthetic mechanical wear event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0140,EQ-2123,Mavelikara Medical Centre,2026-03-08,Sensor fault,Medium,2,Resolved,2026-03-08,Synthetic sensor fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0141,EQ-2125,Ernakulam Specialist Hospital,2026-10-11,Sensor fault,High,2,Resolved,2026-10-13,Synthetic sensor fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0142,EQ-2126,Kottayam Institute of Medical Sciences,2026-10-17,Software fault,Medium,8,Resolved,2026-10-18,Synthetic software fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0143,EQ-2126,Kottayam Institute of Medical Sciences,2026-03-04,Sensor fault,Medium,8,Resolved,2026-03-06,Synthetic sensor fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0144,EQ-2126,Kottayam Institute of Medical Sciences,2026-05-22,Software fault,Medium,6,Resolved,2026-05-23,Synthetic software fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0145,EQ-2127,Pathanamthitta District Hospital,2026-10-06,Sensor fault,Medium,6,Resolved,2026-10-07,Synthetic sensor fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0146,EQ-2128,Kollam Coastal Medical Centre,2026-10-24,Sensor fault,Medium,4,Resolved,2026-10-25,Synthetic sensor fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0147,EQ-2128,Kollam Coastal Medical Centre,2026-03-23,Power supply,Medium,10,Resolved,2026-03-24,Synthetic power supply event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0148,EQ-2131,Kannur Government Hospital,2026-10-02,Power supply,High,4,Resolved,2026-10-02,Synthetic power supply event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0149,EQ-2132,Alappuzha District Hospital,2026-10-13,Mechanical wear,High,2,Resolved,2026-10-15,Synthetic mechanical wear event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0150,EQ-2133,Government Medical College Alappuzha,2026-10-06,Software fault,Medium,6,Resolved,2026-10-06,Synthetic software fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0151,EQ-2133,Government Medical College Alappuzha,2026-03-19,Sensor fault,Medium,8,Resolved,2026-03-20,Synthetic sensor fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0152,EQ-2135,Mavelikara Medical Centre,2026-10-12,Calibration drift,Medium,2,Resolved,2026-10-12,Synthetic calibration drift event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0153,EQ-2136,Kochi Metro General Hospital,2026-10-08,Power supply,High,4,Resolved,2026-10-08,Synthetic power supply event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0154,EQ-2136,Kochi Metro General Hospital,2026-03-04,Sensor fault,High,8,Resolved,2026-03-05,Synthetic sensor fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0155,EQ-2136,Kochi Metro General Hospital,2026-05-21,Mechanical wear,High,10,Resolved,2026-05-23,Synthetic mechanical wear event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0156,EQ-2137,Ernakulam Specialist Hospital,2026-10-27,Mechanical wear,High,8,Resolved,2026-10-28,Synthetic mechanical wear event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0157,EQ-2138,Kottayam Institute of Medical Sciences,2026-10-12,Software fault,High,8,Resolved,2026-10-12,Synthetic software fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0158,EQ-2138,Kottayam Institute of Medical Sciences,2026-03-06,Mechanical wear,High,10,Resolved,2026-03-06,Synthetic mechanical wear event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0159,EQ-2141,Thrissur Care Hospital,2026-10-12,Power supply,High,8,Resolved,2026-10-12,Synthetic power supply event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0160,EQ-2142,Palakkad Regional Hospital,2026-10-09,Software fault,Medium,4,Resolved,2026-10-09,Synthetic software fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0161,EQ-2143,Kannur Government Hospital,2026-10-09,Sensor fault,High,2,Resolved,2026-10-10,Synthetic sensor fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0162,EQ-2143,Kannur Government Hospital,2026-03-03,Calibration drift,High,8,Resolved,2026-03-05,Synthetic calibration drift event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0163,EQ-2145,Government Medical College Alappuzha,2026-10-16,Sensor fault,High,4,Resolved,2026-10-17,Synthetic sensor fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0164,EQ-2146,Cherthala Taluk Hospital,2026-10-09,Calibration drift,High,12,Resolved,2026-10-09,Synthetic calibration drift event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0165,EQ-2146,Cherthala Taluk Hospital,2026-03-22,Software fault,High,12,Resolved,2026-03-24,Synthetic software fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0166,EQ-2146,Cherthala Taluk Hospital,2026-05-21,Mechanical wear,High,2,Resolved,2026-05-21,Synthetic mechanical wear event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0167,EQ-2147,Mavelikara Medical Centre,2026-10-10,Sensor fault,High,10,Resolved,2026-10-11,Synthetic sensor fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0168,EQ-2148,Kochi Metro General Hospital,2026-10-15,Software fault,Medium,6,Resolved,2026-10-16,Synthetic software fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0169,EQ-2148,Kochi Metro General Hospital,2026-03-09,Mechanical wear,Medium,8,Resolved,2026-03-11,Synthetic mechanical wear event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0170,EQ-2151,Pathanamthitta District Hospital,2026-10-25,Software fault,High,8,Resolved,2026-10-26,Synthetic software fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0171,EQ-2152,Kollam Coastal Medical Centre,2026-10-21,Calibration drift,Medium,12,Resolved,2026-10-22,Synthetic calibration drift event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0172,EQ-2153,Thrissur Care Hospital,2026-10-10,Sensor fault,Medium,6,Resolved,2026-10-11,Synthetic sensor fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0173,EQ-2153,Thrissur Care Hospital,2026-03-05,Mechanical wear,Medium,10,Resolved,2026-03-07,Synthetic mechanical wear event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0174,EQ-2155,Kannur Government Hospital,2026-10-04,Calibration drift,Medium,10,Resolved,2026-10-04,Synthetic calibration drift event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0175,EQ-2156,Alappuzha District Hospital,2026-10-23,Power supply,High,8,Resolved,2026-10-25,Synthetic power supply event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0176,EQ-2156,Alappuzha District Hospital,2026-03-21,Software fault,High,12,Resolved,2026-03-22,Synthetic software fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0177,EQ-2156,Alappuzha District Hospital,2026-05-16,Software fault,High,8,Resolved,2026-05-18,Synthetic software fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0178,EQ-2157,Government Medical College Alappuzha,2026-10-12,Power supply,Medium,12,Resolved,2026-10-13,Synthetic power supply event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0179,EQ-2158,Cherthala Taluk Hospital,2026-10-24,Sensor fault,Medium,12,Resolved,2026-10-25,Synthetic sensor fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0180,EQ-2158,Cherthala Taluk Hospital,2026-03-21,Sensor fault,Medium,3,Resolved,2026-03-21,Synthetic sensor fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0181,EQ-2161,Ernakulam Specialist Hospital,2026-10-05,Power supply,High,10,Resolved,2026-10-07,Synthetic power supply event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0182,EQ-2162,Kottayam Institute of Medical Sciences,2026-10-23,Calibration drift,Medium,12,Resolved,2026-10-24,Synthetic calibration drift event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0183,EQ-2163,Pathanamthitta District Hospital,2026-10-07,Mechanical wear,High,4,Resolved,2026-10-08,Synthetic mechanical wear event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0184,EQ-2163,Pathanamthitta District Hospital,2026-03-21,Sensor fault,High,2,Resolved,2026-03-23,Synthetic sensor fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0185,EQ-2165,Thrissur Care Hospital,2026-10-05,Software fault,High,3,Resolved,2026-10-07,Synthetic software fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0186,EQ-2166,Palakkad Regional Hospital,2026-10-14,Mechanical wear,Medium,3,Resolved,2026-10-14,Synthetic mechanical wear event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0187,EQ-2166,Palakkad Regional Hospital,2026-03-03,Software fault,Medium,2,Resolved,2026-03-04,Synthetic software fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0188,EQ-2166,Palakkad Regional Hospital,2026-05-21,Mechanical wear,Medium,4,Resolved,2026-05-22,Synthetic mechanical wear event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0189,EQ-2167,Kannur Government Hospital,2026-10-27,Calibration drift,High,12,Resolved,2026-10-29,Synthetic calibration drift event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0190,EQ-2168,Alappuzha District Hospital,2026-10-23,Power supply,High,10,Resolved,2026-10-25,Synthetic power supply event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0191,EQ-2168,Alappuzha District Hospital,2026-03-20,Software fault,High,4,Resolved,2026-03-22,Synthetic software fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0192,EQ-2171,Mavelikara Medical Centre,2026-10-20,Calibration drift,Medium,3,Resolved,2026-10-22,Synthetic calibration drift event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0193,EQ-2172,Kochi Metro General Hospital,2026-10-04,Sensor fault,Medium,2,Resolved,2026-10-05,Synthetic sensor fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0194,EQ-2173,Ernakulam Specialist Hospital,2026-10-19,Calibration drift,Medium,10,Resolved,2026-10-19,Synthetic calibration drift event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0195,EQ-2173,Ernakulam Specialist Hospital,2026-03-16,Software fault,Medium,12,Resolved,2026-03-17,Synthetic software fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0196,EQ-2175,Pathanamthitta District Hospital,2026-10-12,Power supply,High,4,Resolved,2026-10-13,Synthetic power supply event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0197,EQ-2176,Kollam Coastal Medical Centre,2026-10-06,Sensor fault,Medium,8,Resolved,2026-10-06,Synthetic sensor fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0198,EQ-2176,Kollam Coastal Medical Centre,2026-03-05,Calibration drift,Medium,10,Resolved,2026-03-05,Synthetic calibration drift event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0199,EQ-2176,Kollam Coastal Medical Centre,2026-05-23,Power supply,Medium,4,Resolved,2026-05-25,Synthetic power supply event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0200,EQ-2177,Thrissur Care Hospital,2026-10-15,Mechanical wear,High,6,Resolved,2026-10-15,Synthetic mechanical wear event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0201,EQ-2178,Palakkad Regional Hospital,2026-10-20,Power supply,Medium,12,Resolved,2026-10-22,Synthetic power supply event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0202,EQ-2178,Palakkad Regional Hospital,2026-03-03,Sensor fault,Medium,10,Resolved,2026-03-03,Synthetic sensor fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0203,EQ-2181,Government Medical College Alappuzha,2026-10-21,Power supply,High,12,Resolved,2026-10-21,Synthetic power supply event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0204,EQ-2182,Cherthala Taluk Hospital,2026-10-20,Power supply,Medium,8,Resolved,2026-10-20,Synthetic power supply event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0205,EQ-2183,Mavelikara Medical Centre,2026-10-06,Software fault,Medium,2,Resolved,2026-10-06,Synthetic software fault event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0206,EQ-2183,Mavelikara Medical Centre,2026-03-22,Calibration drift,Medium,6,Resolved,2026-03-23,Synthetic calibration drift event,Synthetic demonstration data - not real NHSRC or hospital records
+BD-0207,EQ-2185,Ernakulam Specialist Hospital,2026-10-20,Sensor fault,High,10,Resolved,2026-10-22,Synthetic sensor fault event,Synthetic demonstration data - not real NHSRC or hospital records
